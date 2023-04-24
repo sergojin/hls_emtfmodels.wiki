@@ -3,13 +3,14 @@ You can find up to date documentation for how to do it on https://fastmachinelea
 
 Clone the hls repository: 
 > git clone https://github.com/sergojin/hls_emtfmodels.git
-
-Edit the yml configuration file, there are few key things:
 - path to the model json and h5 file with weights
 - name of the output directory
 - Xilinx part - I currently use Virtex-7 690T-2 but feel free to change to any supported chip
 - Target clock period, you can also change this later
 - for the precision I keep weights at <24,14> (14 integer bits and 10 fractional, this can be modified and optimized), inputs are all 13b integers and outputs are 8b integers
+
+
+
 
 Execute: 
 > hls4ml convert -c keras-config-emtf_ucv4.yml
