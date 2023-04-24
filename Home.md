@@ -17,12 +17,12 @@ Execute:
 This will create a project directory called my-hls-emtf-ucv4. Few things to examine and possibly change: 
 - in build_prj.tcl you can change clock frequency if needed, I set it to 130MHz for the design to pass at the target 120MHz EMTF (give it some margin)
 - in emtfptnn.cpp change HLS pragmas
-    #pragma HLS ARRAY_PARTITION variable=input1 complete dim=0 
-    #pragma HLS ARRAY_PARTITION variable=layer12_out complete dim=0
-    #pragma HLS INTERFACE ap_none port=input1
-    #pragma HLS INTERFACE ap_vld port=layer12_out
-    #pragma HLS PIPELINE
-    #pragma HLS latency min=1 max=13
+>  #pragma HLS ARRAY_PARTITION variable=input1 complete dim=0 
+>     #pragma HLS ARRAY_PARTITION variable=layer12_out complete dim=0
+>     #pragma HLS INTERFACE ap_none port=input1
+>     #pragma HLS INTERFACE ap_vld port=layer12_out
+>     #pragma HLS PIPELINE
+>     #pragma HLS latency min=1 max=13
 - you can change precision in defines.h if needed
 
 Compile the code and build RTL sources:
